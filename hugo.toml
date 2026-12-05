@@ -1,0 +1,103 @@
+baseURL = "https://emrebalikci.com/"
+title = "Emre Balıkçı"
+theme = "freaky"
+languageCode = "en-us"
+defaultContentLanguage = "en"
+
+[build]
+  writeStats = true
+
+[outputs]
+  home = ["HTML", "JSON"]
+
+[params]
+  handle = "emrebalikci"
+  name = "Emre Balıkçı"
+  aka = "Data & AI Enthusiast"
+  bio = "Software Engineer, Data Scientist, AI Researcher"
+  location = "Turkey"
+
+  # Hero avatars
+  [params.hero]
+    avatar1 = "images/avatar1.jpg"
+    avatar2 = "images/avatar2.jpg"
+    hold_a = 4500
+    hold_b = 1500
+
+  current_roles = [
+    "Software Engineer",
+    "Data Scientist",
+    "Open Source Contributor",
+  ]
+
+  [[params.orgs]]
+    name = "GitHub"
+    link = "https://github.com/emrebalikci"
+
+  [[params.orgs]]
+    name = "LinkedIn"
+    link = "https://linkedin.com/in/emrebalikci"
+
+  [params.about]
+    lead = "Building data-driven solutions and exploring AI."
+    body = """I'm a passionate software engineer and data scientist with a focus on creating meaningful solutions through technology. 
+
+I enjoy working on data analytics, machine learning, and building scalable systems. When I'm not coding, you can find me exploring new technologies or contributing to open-source projects."""
+
+  [[params.tracks]]
+    title = "Engineering"
+    subtitle = "Build robust systems and applications."
+    link = "https://github.com/emrebalikci"
+    avatar1 = "images/code_avatar_1.jpg"
+    avatar2 = "images/code_avatar_2.jpg"
+    hold_a = 5800
+    hold_b = 3800
+    delay = 500
+
+  [[params.tracks]]
+    title = "Data Science"
+    subtitle = "Transform data into insights."
+    link = "https://emrebalikci.com/projects"
+    avatar1 = "images/data_avatar_1.jpg"
+    avatar2 = "images/data_avatar_2.jpg"
+    hold_a = 6500
+    hold_b = 4200
+    delay = 1100
+
+  [[params.tracks]]
+    title = "Open Source"
+    subtitle = "Contribute and collaborate."
+    link = "https://github.com/emrebalikci"
+    avatar1 = "images/opensource_avatar_1.jpg"
+    avatar2 = "images/opensource_avatar_2.jpg"
+    hold_a = 7200
+    hold_b = 4800
+    delay = 1700
+
+  [[params.contact_purposes]]
+    value = "collaboration"
+    label = "Collaboration"
+
+  [[params.contact_purposes]]
+    value = "question"
+    label = "Question"
+
+  [[params.contact_purposes]]
+    value = "project"
+    label = "Project"
+
+  [[params.contact_purposes]]
+    value = "speaking"
+    label = "Speaking"
+
+  [[params.contact_purposes]]
+    value = "other"
+    label = "Other"
+
+[params.social]
+  github = "https://github.com/emrebalikci"
+  linkedin = "https://linkedin.com/in/emrebalikci"
+  twitter = "https://x.com/emrebalikci"
+  
+[params.style]
+  accentColor = "#0066cc"
