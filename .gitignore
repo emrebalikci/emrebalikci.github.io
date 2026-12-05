@@ -1,12 +1,17 @@
-# Local Site Directories
-_site/
-.sass-cache/
-.jekyll-cache/
-.jekyll-metadata
+# Hugo
+/public/
+/resources/
+.hugo_build.lock
 
-# To generate Gemfile.lock -> use: $ bundle install
-# If unknown encoding name CP720 Error occured -> use: $ chcp.com 1252
-Gemfile.lock
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
 
-# Photoshop Documents
-Preview.psd
+# OS
+.DS_Store
+Thumbs.db
+.env
+.env.local
