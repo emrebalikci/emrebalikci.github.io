@@ -1,0 +1,58 @@
+## Basic Configuration
+baseURL = 'https://emrebalikci.com/'
+locale = 'tr'
+title = 'Emre Balıkçı'
+author = "Emre Balıkçı"
+
+contentdir = "content"
+layoutdir = "layouts"
+publishdir = "public"
+
+theme = "hugo-goa"
+
+## Site Settings
+[params]
+author = "Emre Balıkçı"
+intro = "Yazılım mühendisi"
+description = "Teknoloji, yazılım geliştirme ve web hakkındaki düşüncelerim."
+authorimage = "profile.png"
+dateformat = "2 Jan 2006"
+
+## Site Meta Settings
+[params.meta]
+description = "Emre Balıkçı - Yazılım Mühendisi"
+keywords = "yazılım,geliştirme,web,teknoloji,hugo"
+
+## Social Accounts
+[params.social]
+github = "emrebalikci"
+linkedin = "emrebalikci"
+email = "emre@emrebalikci.com"
+
+## Extras
+[params.extra]
+copyright = "© 2026. Emre Balıkçı. [Some Rights Reserved](http://creativecommons.org/licenses/by/3.0/)."
+poweredby = true
+highlightjs = true
+socialmarkup = true
+toc = true
+displayrssicon = true
+
+## Main Menu
+[[menu.main]]
+name = "posts"
+weight = 100
+identifier = "posts"
+url = "posts/"
+
+[[menu.main]]
+name = "about"
+identifier = "about"
+weight = 200
+url = "about/"
+
+[[menu.main]]
+name = "projects"
+identifier = "projects"
+weight = 300
+url = "projects/"

@@ -1,0 +1,37 @@
+# Hugo
+/public/
+/resources/
+/hugo_stats.json
+
+# Emacs
+*~
+#*#
+.\#*
+
+# Vim
+.*.sw[a-z]
+*.sw[0-9]
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Node dependencies (if using frontend build tools)
+node_modules/
+package-lock.json
+yarn.lock
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# OS
+.env
+.env.local
